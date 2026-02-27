@@ -2,6 +2,8 @@
 
 > **A production-ready full-stack task management application** built with Node.js, Express, MongoDB, and React 18. Features JWT authentication, Role-Based Access Control (RBAC), full CRUD operations, Swagger documentation, and Docker containerization.
 
+**API Documentation:** [Interactive Swagger UI](http://localhost:5001/api-docs) (Make sure the backend is running)
+
 ---
 
 ## Table of Contents
