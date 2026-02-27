@@ -478,11 +478,11 @@ graph TB
 
 ```mermaid
 stateDiagram-v2
-    [*] --> pending : Task Created\n(POST /api/v1/tasks)
+    [*] --> pending : Task Created (POST /api/v1/tasks)
 
-    pending --> in_progress : User updates status\n(PUT /api/v1/tasks/:id)
+    pending --> in_progress : User updates status (PUT /api/v1/tasks/:id)
     pending --> completed : User marks done
-    pending --> [*] : Deleted\n(DELETE /api/v1/tasks/:id)
+    pending --> [*] : Deleted (DELETE /api/v1/tasks/:id)
 
     in_progress : in-progress
     in_progress --> pending : Reverted
